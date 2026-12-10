@@ -17,9 +17,9 @@
   z-index: 0;
   pointer-events: none;
   background-image:
-    linear-gradient(180deg, rgba(245, 242, 249, 0) 70%, var(--page-bg, #f5f2f9) 100%),
+    linear-gradient(180deg, rgba(240, 237, 232, 0) 80%, var(--page-bg, #f0ede8) 100%),
     var(--landing-image),
-    linear-gradient(180deg, #7a2a9a 0%, #9e3a7e 40%, #c86090 72%, #f5f2f9 100%);
+    linear-gradient(180deg, #94bae4 0%, #aac9e9 24%, #c5daf1 47%, #e3edf5 70%, #eeece9 88%, #f0ede8 100%);
   background-size: cover, cover, cover;
   background-position: center, center, center;
   background-repeat: no-repeat;

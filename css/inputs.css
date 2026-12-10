@@ -270,20 +270,20 @@
 .ln-demo-login {
   margin-top: 10px;
   padding: 12px 14px;
-  border: 1px solid #e8d0f0;
+  border: 1px solid #d0f0e3;
   border-radius: var(--r-md);
-  background: #faf5fd;
+  background: #f4faf7;
 }
 
 .ln-demo-login-title {
   margin-bottom: 5px;
-  color: #3d0f47;
+  color: #0f3d26;
   font-size: 10px;
   font-weight: 700;
 }
 
 .ln-demo-login-copy {
-  color: #6b3a7a;
+  color: #18533a;
   font-size: 9px;
   line-height: 1.5;
   overflow-wrap: anywhere;

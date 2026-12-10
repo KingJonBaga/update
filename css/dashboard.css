@@ -263,8 +263,8 @@
 }
 
 .stat-pill-icon.purple {
-  background: #f0eafd;
-  color: #7653b7;
+  background: #e8f5ee;
+  color: #1e6b45;
 }
 
 .stat-pill-num {
@@ -1524,7 +1524,7 @@ html.bp-max-768 .app-toast {
 }
 
 .clinic-marker.purple {
-  background: #9270d3;
+  background: #2a8f5e;
 }
 
 .clinic-schedule-item>div,
@@ -3082,9 +3082,9 @@ html.bp-max-768 .contact-support-band {
 
 .patient-space-badge {
   padding: 4px 10px;
-  border: 1px solid #f5cbd1;
+  border: 1px solid #b6e8cc;
   border-radius: 999px;
-  color: #a43d53;
+  color: #14472e;
   font-size: 8px;
   font-weight: 700;
   letter-spacing: .12em;
@@ -3177,7 +3177,7 @@ html.bp-max-768 .contact-support-band {
 
 .patient-eyebrow {
   margin-bottom: 7px;
-  color: #b33c57;
+  color: #1e6b45;
   font-size: 9px;
   font-weight: 800;
   letter-spacing: .17em;
@@ -3722,7 +3722,7 @@ html.bp-max-768 .contact-support-band {
 
 .patient-profile-content .profile-eyebrow {
   margin-bottom: 6px;
-  color: #b33c57;
+  color: #1e6b45;
   font-size: 9px;
   letter-spacing: .17em;
 }
@@ -4000,7 +4000,7 @@ html.bp-max-768 .contact-support-band {
 
 .records-page-heading .profile-eyebrow {
   margin-bottom: 6px;
-  color: #b33c57;
+  color: #1e6b45;
   font-size: 9px;
   letter-spacing: .17em;
 }
@@ -4452,7 +4452,7 @@ html.bp-max-768 .contact-support-band {
 
 .appointments-page-heading .profile-eyebrow {
   margin-bottom: 6px;
-  color: #b33c57;
+  color: #1e6b45;
   font-size: 9px;
   letter-spacing: .17em;
 }
@@ -4734,7 +4734,7 @@ html.bp-max-768 .contact-support-band {
 
 .postpartum-page-heading .profile-eyebrow {
   margin-bottom: 6px;
-  color: #b33c57;
+  color: #1e6b45;
   font-size: 9px;
   letter-spacing: .17em;
 }
@@ -5173,9 +5173,9 @@ html.admin-dashboard-active::-webkit-scrollbar-thumb:hover {
 
 .admin-space-badge {
   padding: 5px 10px;
-  border: 1px solid #f3c7ce;
+  border: 1px solid #b6e8cc;
   border-radius: 999px;
-  color: #a43d53;
+  color: #14472e;
   font-size: 8px;
   font-weight: 800;
   letter-spacing: .14em;
@@ -5205,7 +5205,7 @@ html.admin-dashboard-active::-webkit-scrollbar-thumb:hover {
 
 #page-admin .dash-date {
   margin-bottom: 7px;
-  color: #b33c57;
+  color: #1e6b45;
   font-size: 9px;
   letter-spacing: .17em;
 }
@@ -5411,7 +5411,7 @@ html.admin-dashboard-active::-webkit-scrollbar-thumb:hover {
 
 .capacity-legend span:last-child {
   background: #fff1f3;
-  color: #a43d53;
+  color: #14472e;
 }
 
 .capacity-legend i,
@@ -5501,7 +5501,7 @@ html.admin-dashboard-active::-webkit-scrollbar-thumb:hover {
 
 .system-status-list .status-delayed {
   background: #fff1f3;
-  color: #a43d53;
+  color: #14472e;
 }
 
 .admin-audit-preview {
@@ -5979,7 +5979,7 @@ html.admin-dashboard-active::-webkit-scrollbar-thumb:hover {
 
 .account-status.pending {
   background: #fde4e7;
-  color: #a43d53;
+  color: #14472e;
 }
 
 .account-status.suspended {
@@ -6070,7 +6070,7 @@ html.admin-dashboard-active::-webkit-scrollbar-thumb:hover {
 
 .account-detail-heading p {
   margin-bottom: 6px;
-  color: #b33c57;
+  color: #1e6b45;
   font-size: 8px;
   font-weight: 800;
   letter-spacing: .14em;
@@ -7038,7 +7038,7 @@ html.admin-dashboard-active::-webkit-scrollbar-thumb:hover {
 #page-provider .caseload-page-heading .dash-date,
 #page-admin .admin-panel .dash-header .dash-date {
   margin-bottom: 4px;
-  color: #b33c57;
+  color: #1e6b45;
   font-size: 8px;
   letter-spacing: .15em;
 }

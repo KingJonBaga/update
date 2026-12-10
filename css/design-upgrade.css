@@ -776,8 +776,8 @@ html {
    ═══════════════════════════════════════════════════════════════ */
 
 .preg-card {
-  background: linear-gradient(130deg, #2460d8 0%, #4f46e5 55%, #7c3aed 100%);
-  box-shadow: 0 10px 32px rgba(36, 96, 216, .3), 0 2px 8px rgba(36, 96, 216, .15);
+  background: linear-gradient(130deg, #0f3d26 0%, #1e6b45 55%, #2a8f5e 100%);
+  box-shadow: 0 10px 32px rgba(20, 71, 46, .3), 0 2px 8px rgba(20, 71, 46, .15);
   border-radius: 20px;
 }
 
@@ -861,27 +861,27 @@ html {
 
 /* Live clinic list: each visit's step, with the nurse's check (js/care-team.js) */
 #povClinicList .pov-clinic-row { align-items: flex-start; }
-#povClinicList .pov-clinic-avatar { background: #f0daf5; color: #5c1a6b; }
+#povClinicList .pov-clinic-avatar { background: #dff0e6; color: #14472e; }
 #povClinicList .pov-appt-badge { border: 1px solid transparent; }
 #povClinicList .pov-appt-badge--scheduled { background: #f2efe9; color: #4b5563; border-color: #e5e0d8; }
 #povClinicList .pov-appt-badge--checked { background: #fffbeb; color: #92400e; border-color: #fde68a; }
-.pov-appt-badge--ready { background: #faf0fd; color: #6b1a80; border: 1px solid #e0b0f0; }
+.pov-appt-badge--ready { background: #f2f8f4; color: #18533a; border: 1px solid #c0e8d2; }
 .pov-appt-badge--seen { background: #f0fdf4; color: #15803d; border: 1px solid #bbf7d0; }
 .pov-clinic-side { display: flex; flex-direction: column; align-items: flex-end; gap: 6px; flex-shrink: 0; }
 .pov-seen-btn {
   padding: 5px 12px;
-  border: 1px solid #5c1a6b;
+  border: 1px solid #14472e;
   border-radius: 999px;
-  background: #5c1a6b;
+  background: #14472e;
   color: #fff;
   font: inherit;
   font-size: 11.5px;
   font-weight: 700;
   cursor: pointer;
 }
-.pov-seen-btn:hover { background: #3d0f47; }
+.pov-seen-btn:hover { background: #0f3d26; }
 .pov-seen-btn:disabled { opacity: .6; cursor: default; }
-.pov-seen-btn:focus-visible { outline: 2px solid rgba(92, 26, 107, .45); outline-offset: 2px; }
+.pov-seen-btn:focus-visible { outline: 2px solid rgba(20, 71, 46, .45); outline-offset: 2px; }
 .pov-check-line { display: block; margin-top: 3px; color: #4b5563; font-size: 11.5px; line-height: 1.4; }
 .pov-check-signs { color: #6b7280; }
 .pov-check-signs.has-signs { color: #8a3b12; font-weight: 700; }
@@ -1119,7 +1119,7 @@ select:focus,
 textarea:focus {
   outline: none;
   border-color: var(--teal-mid) !important;
-  box-shadow: 0 0 0 3px rgba(92, 26, 107, .13) !important;
+  box-shadow: 0 0 0 3px rgba(20, 71, 46, .13) !important;
 }
 
 /* Primary action buttons */
@@ -1841,28 +1841,28 @@ textarea:focus {
    ═══════════════════════════════════════════════════════════════ */
 
 #page-provider.is-midwife {
-  --mw-plum: #5e2750;
-  --mw-plum-2: #8a3b6f;
-  --mw-rose: #c2577f;
-  --mw-blush: #fbf1f4;
-  --mw-line: #f0dde5;
-  background: #fdf7f9;
+  --mw-plum: #14472e;
+  --mw-plum-2: #1e6b45;
+  --mw-rose: #2a8f5e;
+  --mw-blush: #eef7f3;
+  --mw-line: #d2e5df;
+  background: #f4faf7;
 }
 
-#page-provider.is-midwife > header.app-bar { background: #fffafb; border-bottom-color: var(--mw-line); }
+#page-provider.is-midwife > header.app-bar { background: #ffffff; border-bottom-color: var(--mw-line); }
 
 #page-provider.is-midwife > header.app-bar .app-brand-icon {
   background: linear-gradient(135deg, var(--mw-plum) 0%, var(--mw-rose) 100%) !important;
-  box-shadow: 0 2px 8px rgba(94, 39, 80, .3);
+  box-shadow: 0 2px 8px rgba(20, 71, 46, .3);
 }
 
 #page-provider.is-midwife > header.app-bar .app-nav-item.active {
   background: linear-gradient(110deg, var(--mw-plum), var(--mw-plum-2)) !important;
-  box-shadow: 0 3px 10px rgba(94, 39, 80, .25) !important;
+  box-shadow: 0 3px 10px rgba(20, 71, 46, .25) !important;
 }
 
 #page-provider.is-midwife > header.app-bar .app-nav-item:hover:not(.active) {
-  background: rgba(94, 39, 80, .07) !important;
+  background: rgba(20, 71, 46, .07) !important;
   color: var(--mw-plum) !important;
 }
 
@@ -1889,7 +1889,7 @@ textarea:focus {
     radial-gradient(circle at 78% 110%, rgba(255, 255, 255, .1) 0 120px, transparent 121px),
     linear-gradient(125deg, var(--mw-plum) 0%, var(--mw-plum-2) 55%, var(--mw-rose) 100%);
   color: #fff;
-  box-shadow: 0 16px 40px rgba(94, 39, 80, .25);
+  box-shadow: 0 16px 40px rgba(20, 71, 46, .25);
 }
 
 .mw-eyebrow { margin: 0 0 8px; font-size: 11.5px; font-weight: 800; letter-spacing: .14em; opacity: .85; }
@@ -1936,20 +1936,20 @@ textarea:focus {
   border: 1px solid var(--mw-line);
   border-radius: 22px;
   background: #fff;
-  box-shadow: 0 1px 3px rgba(94, 39, 80, .05), 0 8px 24px rgba(94, 39, 80, .05);
+  box-shadow: 0 1px 3px rgba(20, 71, 46, .05), 0 8px 24px rgba(20, 71, 46, .05);
 }
 
 .mw-card + .mw-card,
 .mw-overview > .mw-card { margin-bottom: 20px; }
 
 .mw-card-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; }
-.mw-card-head h2 { display: flex; align-items: center; gap: 9px; margin: 0; color: #2d1426; font-size: 17px; font-weight: 800; }
+.mw-card-head h2 { display: flex; align-items: center; gap: 9px; margin: 0; color: #0b2e1d; font-size: 17px; font-weight: 800; }
 .mw-card-head h2 i { color: var(--mw-rose); }
 .mw-card-head p { margin: 3px 0 0; color: #8b7282; font-size: 13px; }
 
 .mw-text-btn { border: 0; background: none; color: var(--mw-plum-2); font: inherit; font-size: 13px; font-weight: 700; cursor: pointer; }
 
-#page-provider.is-midwife .new-booking-row.is-new { border-color: #ecc4d4; background: var(--mw-blush); box-shadow: inset 3px 0 0 var(--mw-rose); }
+#page-provider.is-midwife .new-booking-row.is-new { border-color: #b6e8cc; background: var(--mw-blush); box-shadow: inset 3px 0 0 var(--mw-rose); }
 #page-provider.is-midwife .new-booking-avatar { background: var(--mw-blush); color: var(--mw-plum); }
 #page-provider.is-midwife .new-booking-tag { background: var(--mw-rose); }
 #page-provider.is-midwife .new-booking-btn { color: var(--mw-plum); }
@@ -1988,7 +1988,7 @@ textarea:focus {
 .mw-timeline li.is-done::before { background: #2f8a5b; }
 .mw-time { flex: 0 0 44px; color: var(--mw-plum); font-size: 13px; font-weight: 800; }
 .mw-stop { display: flex; flex: 1; min-width: 0; flex-direction: column; margin-left: 14px; font-size: 13px; }
-.mw-stop strong { color: #2d1426; font-size: 14px; }
+.mw-stop strong { color: #0b2e1d; font-size: 14px; }
 .mw-stop span { color: #8b7282; }
 .mw-timeline li.is-done .mw-stop { opacity: .55; }
 .mw-timeline li.is-done .mw-stop strong { text-decoration: line-through; }
@@ -2044,7 +2044,7 @@ textarea:focus {
 .mw-due-list li > div,
 .mw-post-list li > div { display: flex; flex: 1; min-width: 0; flex-direction: column; font-size: 13px; }
 .mw-due-list strong,
-.mw-post-list strong { color: #2d1426; font-size: 14px; }
+.mw-post-list strong { color: #0b2e1d; font-size: 14px; }
 .mw-due-list span,
 .mw-post-list span { color: #8b7282; }
 
@@ -2089,8 +2089,8 @@ textarea:focus {
 
 /* Highlight a card reached through a header jump link. */
 @keyframes card-flash {
-  0%   { box-shadow: 0 0 0 0 rgba(194, 87, 127, 0); }
-  25%  { box-shadow: 0 0 0 4px rgba(194, 87, 127, .45); }
-  100% { box-shadow: 0 0 0 0 rgba(194, 87, 127, 0); }
+  0%   { box-shadow: 0 0 0 0 rgba(42, 143, 94, 0); }
+  25%  { box-shadow: 0 0 0 4px rgba(42, 143, 94, .45); }
+  100% { box-shadow: 0 0 0 0 rgba(42, 143, 94, 0); }
 }
 .card-flash { animation: card-flash 1.2s ease-out; }

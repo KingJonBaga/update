@@ -1,5 +1,5 @@
 ﻿#provider-overview {
-  background: #f5f2f9;
+  background: #f0ede8;
   min-height: 100%;
   padding-bottom: 32px;
 }
@@ -64,7 +64,7 @@
 }
 
 .pov-btn-outline:hover {
-  border-color: #5c1a6b;
+  border-color: #14472e;
   box-shadow: 0 1px 4px rgba(0, 0, 0, .08);
 }
 
@@ -76,7 +76,7 @@
   font-size: 13px;
   font-weight: 600;
   color: #fff;
-  background: #5c1a6b;
+  background: #14472e;
   border: none;
   border-radius: 999px;
   cursor: pointer;
@@ -85,7 +85,7 @@
 }
 
 .pov-btn-primary:hover {
-  background: #3d0f47;
+  background: #0f3d26;
 }
 
 /* Stat cards */
@@ -104,8 +104,8 @@
 }
 
 .pov-stat-card--tint {
-  background: #f0dcf7;
-  border-color: #d8aaea;
+  background: #dff0e6;
+  border-color: #b6e8cc;
 }
 
 .pov-stat-card--pink {
@@ -183,9 +183,9 @@
   padding: 5px 12px;
   font-size: 12px;
   font-weight: 600;
-  color: #5c1a6b;
+  color: #14472e;
   background: #fff;
-  border: 1.5px solid #d8b0ee;
+  border: 1.5px solid #b6e8cc;
   border-radius: 999px;
   cursor: pointer;
   white-space: nowrap;
@@ -194,7 +194,7 @@
 }
 
 .pov-text-btn:hover {
-  border-color: #5c1a6b;
+  border-color: #14472e;
   text-decoration: none;
 }
 
@@ -278,7 +278,7 @@
 }
 
 .pov-clinic-link {
-  color: #5c1a6b;
+  color: #14472e;
   text-decoration: underline;
 }
 
@@ -298,8 +298,8 @@
 }
 
 .pov-appt-badge--inroom {
-  background: #f0daf5;
-  color: #5c1a6b;
+  background: #dff0e6;
+  color: #14472e;
 }
 
 .pov-appt-badge--waiting {
@@ -399,7 +399,7 @@
   font-size: 13px;
   font-weight: 600;
   color: #fff;
-  background: #5c1a6b;
+  background: #14472e;
   border: none;
   border-radius: 8px;
   cursor: pointer;
@@ -411,13 +411,13 @@
 }
 
 .pov-acknowledge-btn:hover {
-  background: #3d0f47;
+  background: #0f3d26;
 }
 
 /* Caseload snapshot card */
 .pov-snapshot-card {
-  background: linear-gradient(130deg, #4a1055 0%, #7a2490 100%);
-  border: 1px solid #5c1a6b;
+  background: linear-gradient(130deg, #0f3d26 0%, #1e6b45 100%);
+  border: 1px solid #14472e;
   border-radius: 12px;
   padding: 20px;
 }
@@ -426,7 +426,7 @@
   font-size: 10px;
   font-weight: 700;
   letter-spacing: .09em;
-  color: #e8b0f0;
+  color: #b6e8cc;
   text-transform: uppercase;
   margin-bottom: 8px;
 }
@@ -441,14 +441,14 @@
 
 .pov-snapshot-body {
   font-size: 12.5px;
-  color: #d8a0e8;
+  color: #a8e1d3;
   line-height: 1.55;
   margin-bottom: 16px;
 }
 
 .pov-snapshot-ts {
   font-size: 11.5px;
-  color: #e8b0f0;
+  color: #b6e8cc;
   display: flex;
   align-items: center;
   gap: 6px;
@@ -516,7 +516,7 @@
 
 .pov-patient-link:hover strong {
   text-decoration: underline;
-  color: #5c1a6b;
+  color: #14472e;
 }
 
 .pov-patient-link strong {

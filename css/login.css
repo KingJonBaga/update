@@ -592,20 +592,20 @@ html {
 .ln-demo-login {
   margin-top: 10px;
   padding: 12px 14px;
-  border: 1px solid #e8d0f0;
+  border: 1px solid #d0f0e3;
   border-radius: var(--r-md);
-  background: #faf5fd;
+  background: #f4faf7;
 }
 
 .ln-demo-login-title {
   margin-bottom: 5px;
-  color: #3d0f47;
+  color: #0f3d26;
   font-size: 10px;
   font-weight: 700;
 }
 
 .ln-demo-login-copy {
-  color: #6b3a7a;
+  color: #18533a;
   font-size: 9px;
   line-height: 1.5;
   overflow-wrap: anywhere;
@@ -645,7 +645,7 @@ html.bp-short-desktop .ln-help {
 }
 
 .ln-footer {
-  background: linear-gradient(165deg, #2a0633 0%, #3d0f47 50%, #2a0633 100%);
+  background: linear-gradient(165deg, #0b2e1d 0%, #0f3d26 50%, #0b2e1d 100%);
   color: rgba(255, 255, 255, 0.75);
   flex-shrink: 0;
   margin-top: auto;
@@ -908,7 +908,7 @@ html.bp-short-desktop .ln-help {
   margin-top: 28px;
   overflow: hidden;
   border-radius: var(--r-lg);
-  background: #f5e0fc;
+  background: #e3f1e8;
   box-shadow: var(--sh-sm);
 }
 
@@ -917,14 +917,14 @@ html.bp-short-desktop .ln-help {
   min-height: 0;
   min-width: 0;
   overflow: hidden;
-  background: linear-gradient(135deg, #e0c0f0, #6b1a80);
+  background: linear-gradient(135deg, #c8e8d4, #18533a);
 }
 
 .landing-story-image::after {
   position: absolute;
   inset: 0;
   content: "";
-  background: linear-gradient(90deg, rgba(74, 16, 85, .03), rgba(74, 16, 85, .18));
+  background: linear-gradient(90deg, rgba(15, 61, 38, .03), rgba(15, 61, 38, .18));
 }
 
 .landing-story-image img {
@@ -955,7 +955,7 @@ html.bp-short-desktop .ln-help {
   margin-bottom: 12px;
   border-radius: 50%;
   color: #fff;
-  background: linear-gradient(135deg, #5c1a6b, #8c2fa8);
+  background: linear-gradient(135deg, #14472e, #2a8f5e);
 }
 
 .landing-story-copy .landing-eyebrow {
@@ -991,12 +991,12 @@ html.bp-short-desktop .ln-help {
   padding: 22px clamp(20px, 3vw, 34px);
   border-radius: var(--r-lg);
   color: #fff;
-  background: linear-gradient(130deg, #3d0f47 0%, #6b2080 60%, #8c2fa8 100%);
+  background: linear-gradient(130deg, #0f3d26 0%, #1e6b45 60%, #2a8f5e 100%);
 }
 
 .care-journey-heading .landing-eyebrow {
   margin-bottom: 8px;
-  color: #e8b0f0;
+  color: #b6e8cc;
 }
 
 .care-journey-heading h3 {
@@ -1042,7 +1042,7 @@ html.bp-short-desktop .ln-help {
 }
 
 .care-journey-arrow {
-  color: #e8b0f0;
+  color: #b6e8cc;
   font-size: 14px;
 }
 
@@ -1149,7 +1149,7 @@ html.bp-short-desktop .ln-help {
   display: grid;
   place-items: center;
   border-radius: 8px;
-  color: #5c1a6b;
+  color: #14472e;
   background: transparent;
   font-size: 16px;
   margin-top: 1px;
@@ -1217,8 +1217,8 @@ html.bp-short-desktop .ln-help {
 
 .contact-field input:focus,
 .contact-field textarea:focus {
-  border-color: #5c1a6b;
-  box-shadow: 0 0 0 3px rgba(92, 26, 107, .1);
+  border-color: #14472e;
+  box-shadow: 0 0 0 3px rgba(20, 71, 46, .1);
 }
 
 .contact-field textarea {
@@ -1235,7 +1235,7 @@ html.bp-short-desktop .ln-help {
 .contact-submit-new {
   width: 100%;
   padding: 14px 20px;
-  background: linear-gradient(135deg, #5c1a6b 0%, #8c2fa8 100%);
+  background: linear-gradient(135deg, #14472e 0%, #2a8f5e 100%);
   color: #fff;
   font-size: 13px;
   font-weight: 700;
@@ -1248,7 +1248,7 @@ html.bp-short-desktop .ln-help {
 }
 
 .contact-submit-new:hover {
-  background: linear-gradient(135deg, #3d0f47 0%, #5c1a6b 100%);
+  background: linear-gradient(135deg, #0f3d26 0%, #14472e 100%);
   transform: translateY(-1px);
 }
 
@@ -1261,7 +1261,7 @@ html.bp-short-desktop .ln-help {
 .contact-form-status {
   min-height: 0;
   font-size: 13px;
-  color: #5c1a6b;
+  color: #14472e;
   font-weight: 600;
   line-height: 1.5;
 }
@@ -1345,8 +1345,8 @@ html.bp-short-desktop .ln-help {
   justify-content: space-between;
   gap: 16px;
   padding: 14px 18px;
-  background: #f5eafd;
-  border: 1.5px dashed #d0a0e8;
+  background: #e8f5ee;
+  border: 1.5px dashed #a8e1d3;
   border-radius: 14px;
   margin-top: 4px;
 }
@@ -1361,7 +1361,7 @@ html.bp-short-desktop .ln-help {
   align-items: center;
   gap: 8px;
   padding: 9px 18px;
-  background: linear-gradient(135deg, #5c1a6b 0%, #8c2fa8 100%);
+  background: linear-gradient(135deg, #14472e 0%, #2a8f5e 100%);
   color: #fff;
   font-size: 13px;
   font-weight: 600;
@@ -1374,7 +1374,7 @@ html.bp-short-desktop .ln-help {
 }
 
 .help-return-btn:hover {
-  background: linear-gradient(135deg, #3d0f47 0%, #5c1a6b 100%);
+  background: linear-gradient(135deg, #0f3d26 0%, #14472e 100%);
 }
 
 .contact-layout {
@@ -1533,7 +1533,7 @@ html.bp-short-desktop .ln-help {
   width: 28px;
   height: 28px;
   border-radius: 50%;
-  background: linear-gradient(135deg, #5c1a6b 0%, #8c2fa8 100%);
+  background: linear-gradient(135deg, #14472e 0%, #2a8f5e 100%);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -1684,7 +1684,7 @@ html.bp-short-desktop .ln-help {
   width: 26px;
   height: 26px;
   border-radius: 50%;
-  background: linear-gradient(135deg, #5c1a6b 0%, #8c2fa8 100%);
+  background: linear-gradient(135deg, #14472e 0%, #2a8f5e 100%);
   color: #fff;
   font-size: 9.5px;
   font-weight: 700;
